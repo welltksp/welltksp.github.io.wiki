@@ -8,7 +8,7 @@ Desenvolvemos hardware, firmware e supervisórios sob medida.
 
 ## 🚧 Projetos em Desenvolvimento
 
-### 🫀 [Simulador de ECG](Simulador de ECG)
+### 🫀 [Simulador de ECG](Simulador-ECG)
 Simulador portátil de sinais cardíacos com ATmega328P e DAC0808.
 - ✅ Hardware pronto
 - ✅ Firmware funcional
