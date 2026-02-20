@@ -1,4 +1,4 @@
-# 🫀 Simulador de ECG
+# 🫀 Simulador-ECG
 
 ## 🚧 Status do Projeto: Em Desenvolvimento
 
